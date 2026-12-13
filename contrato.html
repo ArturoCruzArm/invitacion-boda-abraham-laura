@@ -296,18 +296,18 @@
             <li>1 caja impresa personalizada para el USB</li>
         </ul>
 
-        <p><strong data-sb="ocultar">Servicios NO incluidos:</strong></p>
-        <ul data-sb="ocultar">
+        <p><strong>Servicios NO incluidos:</strong></p>
+        <ul>
             <li>Horas extras de cobertura ($500 MXN por hora adicional)</li>
         </ul>
 
         <h2 data-sb="pagos-h">PRECIO Y FORMA DE PAGO</h2>
 
         <div class="info-box">
-            <p><strong>Precio total actualizado del paquete:</strong> <span data-sb="ocultar" class="highlight">$9,500.00 MXN</span> (Nueve mil quinientos pesos 00/100 M.N.)</p>
+            <p data-sb="ocultar"><strong>Precio total actualizado del paquete:</strong> <span class="highlight">$9,500.00 MXN</span> (Nueve mil quinientos pesos 00/100 M.N.)</p>
             <p data-sb="ocultar"><strong>Actualización:</strong> El total incluye $500.00 MXN por el servicio de tomas aéreas con dron.</p>
 
-            <p><strong data-sb="ocultar">Forma de pago:</strong></p>
+            <p data-sb="ocultar"><strong>Forma de pago:</strong></p>
 
             <p data-sb="ocultar"><strong>1. Anticipo (apartado):</strong> $500.00 MXN<br>
             <strong>Estado:</strong> <span class="success">✅ PAGADO</span><br>
@@ -338,15 +338,15 @@
 
             <p data-sb="ocultar" style="margin-top: 1rem;"><strong>Saldo pendiente (invitación digital):</strong> <span class="highlight">$500.00 MXN</span></p>
 
-            <p data-sb="ocultar" style="margin-top: 1.5rem;"><strong>Datos para transferencias:</strong><br>
+            <p style="margin-top: 1.5rem;"><strong>Datos para transferencias:</strong><br>
             Banco: BBVA<br>
             Número de cuenta: 4152 3137 6890 8985<br>
             Titular: Juan Arturo</p>
         </div>
 
-        <h3 data-sb="ocultar">SERVICIOS ADICIONALES (Fuera del paquete de fotografía)</h3>
+        <h3>SERVICIOS ADICIONALES (Fuera del paquete de fotografía)</h3>
 
-        <div data-sb="ocultar" class="info-box" style="background: #F0FDF4;">
+        <div class="info-box" style="background: #F0FDF4;">
             <p><strong>Invitación Digital Personalizada:</strong> $500.00 MXN<br>
             <strong>Estado:</strong> <span class="pending">⏳ PENDIENTE</span></p>
 
@@ -390,11 +390,11 @@
             </tbody>
         </table>
 
-        <p data-sb="ocultar"><em>Nota: Los plazos pueden variar por temporada alta (diciembre). El prestador notificará cualquier ajuste con anticipación.</em></p>
+        <p><em>Nota: Los plazos pueden variar por temporada alta (diciembre). El prestador notificará cualquier ajuste con anticipación.</em></p>
 
-        <h2 data-sb="ocultar">OBLIGACIONES DEL PRESTADOR</h2>
+        <h2>OBLIGACIONES DEL PRESTADOR</h2>
 
-        <ul data-sb="ocultar">
+        <ul>
             <li>Presentarse puntualmente en los lugares y horarios acordados</li>
             <li>Contar con equipo profesional en óptimas condiciones</li>
             <li>Realizar la cobertura con máxima calidad profesional</li>
@@ -404,9 +404,9 @@
             <li>Editar y procesar el material de manera profesional</li>
         </ul>
 
-        <h2 data-sb="ocultar">OBLIGACIONES DE LOS CONTRATANTES</h2>
+        <h2>OBLIGACIONES DE LOS CONTRATANTES</h2>
 
-        <ul data-sb="ocultar">
+        <ul>
             <li>Proporcionar información completa sobre horarios y ubicaciones</li>
             <li>Liquidar el pago total al menos 8 días antes del evento (11/12/2026)</li>
             <li><strong>Proporcionar 2 lugares (asientos) para el prestador en el evento</strong></li>
@@ -415,9 +415,9 @@
             <li>Coordinar facilidades necesarias con responsables del lugar</li>
         </ul>
 
-        <h2 data-sb="ocultar">DERECHOS DE AUTOR</h2>
+        <h2>DERECHOS DE AUTOR</h2>
 
-        <ul data-sb="ocultar">
+        <ul>
             <li>Los derechos de autor pertenecen al prestador</li>
             <li>Los contratantes obtienen derecho de uso personal, familiar y en redes sociales</li>
             <li>El prestador puede usar el material con fines promocionales y para su portafolio</li>
@@ -494,7 +494,7 @@
                 `<tr style="font-weight:700;background:#f5f5f5;"><td style="${td}">TOTAL</td><td style="${tdr}">${total ? money(total) : 'Por definir'}</td></tr>` +
                 pagos.map(p => `<tr><td style="${td}">&#9989; ${esc(p.concepto)}${p.fecha ? ' &mdash; ' + esc(largo(p.fecha).replace(',', '').toLowerCase()) : ''}</td><td style="${tdr}">&minus;${money(p.monto)}</td></tr>`).join('') +
                 (total ? `<tr style="font-weight:700;background:${saldo > 0 ? '#fff3e0' : '#e8f5e9'};"><td style="${td}">${saldo > 0 ? '&#9203; Saldo restante' : '&#9989; Liquidado'}</td><td style="${tdr}">${money(Math.max(saldo, 0))}</td></tr>` : '') + `</tbody></table>` +
-                `<p style="margin:8px 0 0;font-size:0.92em;color:#555;">${!total ? 'Monto por definir.' : saldo > 0 ? (pagado ? `Con el anticipo de ${money(pagado)} <strong>la fecha ya queda apartada</strong>. ` : '') + (ct.dias_liquidar ? `El saldo se liquida <strong>${ct.dias_liquidar} días antes del evento: a más tardar el ${fLiqTxt}</strong>.` : 'El saldo se liquida <strong>a más tardar el día del evento</strong>.') : '<strong>Contrato liquidado.</strong> ¡Gracias!'}</p>`;
+                `<p style="margin:8px 0 0;font-size:0.92em;color:#555;">${!total ? 'Monto por definir.' : saldo > 0 ? (pagado ? `Abonado: <strong>${money(pagado)}</strong>. ` : '') + (ct.dias_liquidar ? `El saldo se liquida <strong>${ct.dias_liquidar} días antes del evento: a más tardar el ${fLiqTxt}</strong>.` : 'El saldo se liquida <strong>a más tardar el día del evento</strong>.') : '<strong>Contrato liquidado.</strong> ¡Gracias!'}</p>`;
             const conds = (ct.condiciones || []).length ? `<ul style="margin:0 0 0 1.2em;padding:0;line-height:1.6;">${ct.condiciones.map(c => `<li>${md(c).replace(/\{(\w+)\}/g, (_, k) => esc(vars[k] ?? ''))}</li>`).join('')}</ul>` : '';
             const put = (sel, html) => { const els = q(sel); if (!els.length) return false; els[0].innerHTML = html; els[0].style.display = ''; for (let i = 1; i < els.length; i++) els[i].style.display = 'none'; return true; };
             // Encabezados: título uniforme; si una sección no tiene contenido aparte, el contenido va tras su encabezado
